@@ -15,7 +15,7 @@ class Cajero:
         else:
             print("Monto Invalido")
 
-    def retirar(self):
+    def retirar_dinero(self):
         monto = float(input("Ingrese el monto a retirar: "))
 
         if monto <= 0:
@@ -46,7 +46,7 @@ class Cajero:
                 self.depositar()
             
             elif opcion == "3":
-                self.retirar()
+                self.retirar_dinero()
             
             elif opcion == "4":
                 print("Gracias por usar el cajero")
@@ -55,9 +55,6 @@ class Cajero:
             else:
                 print("Opcion no valida")
 
-cliente = Cajero("Bryan", 100000)
+cliente = Cajero("Bryan", 150000)
 cliente.menu()
 
-        
-
-        
